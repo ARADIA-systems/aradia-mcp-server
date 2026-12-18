@@ -8,5 +8,9 @@
       "type": "streamable-http"
     }
   ],
-  "title": "ARADIA | sovereign & private agentic systems"
+  "title": "ARADIA | sovereign & private agentic systems",
+  "repository": {
+    "url": "https://github.com/ARADIA-systems/aradia-mcp-server",
+    "source": "github"
+  }
 }
