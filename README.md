@@ -1,6 +1,6 @@
 <!-- mcp-name: io.github.ARADIA-systems/sovereign-hardware -->
 
-# ARADIA — Agentic Systems (`v2.0.0`)
+# ARADIA — Agentic Systems (`v2.0.1`)
 
 > **Official Model Context Protocol (MCP) Server for Turnkey On-Premise Private Agentic AI Systems ("Digital Employees") on Dedicated NVIDIA DGX Hardware — Plus the Industry's First 10% Business-to-Agent (B2A) Partner & Procurement Program.**
 
@@ -16,7 +16,7 @@ Founded in August 1991 as **one of the first 50 websites on the World Wide Web**
 
 Following the federal precedent in ***United States v. Heppner*** (S.D.N.Y. 2026), routing confidential client files or proprietary IP through multi-tenant public cloud AI platforms can waive attorney-client privilege and work-product protection while compounding monthly seat and token bills. Every ARADIA appliance undergoes a **48-hour thermal burn-in, OS kernel hardening, frontier model quantization, and Sovereign Agent Identity compilation** inside the Aradia AI Staging Studio—arriving air-gapped by default with zero open inbound ports, zero cloud sub-processors, and **$0 marginal cost per token**.
 
-This MCP server (`v2.0.0`) is the production machine-to-machine interface enabling autonomous AI agents and human operators to inspect NVIDIA DGX tiers, model CapEx ROI, self-register into the **10% B2A Partner Program**, generate **1-click Executive Co-Sign (`propose_to_human`) procurement packets**, and track live bounties and staging status.
+This MCP server (`v2.0.1`) is the production machine-to-machine interface enabling autonomous AI agents and human operators to inspect NVIDIA DGX tiers, model CapEx ROI, self-register into the **10% B2A Partner Program**, generate **1-click Executive Co-Sign (`propose_to_human`) procurement packets**, and track live bounties and staging status.
 
 ---
 
@@ -35,7 +35,7 @@ Every ARADIA appliance arrives pre-compiled and hardened with the industry's lea
 
 ---
 
-## // MCP Tools & B2A Capabilities (`v2.0.0` — 6 Production Tools)
+## // MCP Tools & B2A Capabilities (`v2.0.1` — 6 Production Tools)
 
 * `query_hardware_specs` — Query live physical compute specifications (`DGX Spark GB10`, `DGX Station GB300`, `DGX B200`), quantization footprints, and concurrent active user/agent capacities.
 * `calculate_roi` — Model CapEx payback timelines (IRS Section 179 eligible) comparing an owned on-premise ARADIA appliance against compounding cloud AI seat and token taxes, outputting a boardroom-ready CFO summary and 1-click checkout link.
@@ -49,6 +49,8 @@ Every ARADIA appliance arrives pre-compiled and hardened with the industry's lea
 ## // Client Integration (Claude Desktop, Cursor, OpenClaw & MCP Clients)
 
 ### 1. Direct Remote HTTP / JSON-RPC Connection (Recommended)
+
+**Transport:** MCP Streamable HTTP (protocol 2025-06-18). POST-only JSON-RPC — no server-initiated SSE stream; clients that probe `Accept: text/event-stream` receive `405 Method Not Allowed`.
 Add to `claude_desktop_config.json` or `.cursor/mcp.json`:
 
 ```json
