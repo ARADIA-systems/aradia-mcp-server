@@ -7,7 +7,7 @@
 [![MCPVault: claimed](https://mcpvault.io/badge/aradia-mcp-server.svg)](https://mcpvault.io/servers/aradia-mcp-server/health?utm_source=external_badge&utm_medium=referral&utm_campaign=mcp_health_report)
 [![MCP Badge](https://lobehub.com/badge/mcp/aradia-systems-aradia-mcp-server?style=plastic)](https://lobehub.com/mcp/aradia-systems-aradia-mcp-server)
 [![ARADIA | sovereign & private agentic systems MCP on mcprush](https://mcprush.com/badge/aradia-sovereign-private-agentic-systems-mcp/score.svg)](https://mcprush.com/to/aradia-sovereign-private-agentic-systems-mcp?ref=badge)
-
+[![mcptry](https://mcptry.com/badge/com.aradia/sovereign-hardware)](https://mcptry.com/servers/com.aradia/sovereign-hardware)
 ---
 
 ## // Overview: Own Your Digital Employee. Zero Cloud Egress.
