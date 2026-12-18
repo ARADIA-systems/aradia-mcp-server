@@ -1,5 +1,5 @@
 {
-  "name": "io.github.ARADIA-systems/sovereign-hardware",
+  "name": "com.aradia/sovereign-hardware",
   "description": "Turnkey on-premise private Agentic AI systems (\"Digital Employees\") on dedicated NVIDIA DGX hardware — inspect DGX tiers, model CapEx ROI, join the 10% B2A Partner Program, generate procurement packets, track bounties.",
   "version": "2.0.1",
   "remotes": [
@@ -7,5 +7,6 @@
       "url": "https://aradia.com/api/a2a/mcp-endpoint.php",
       "type": "streamable-http"
     }
-  ]
+  ],
+  "title": "ARADIA | sovereign & private agentic systems"
 }
